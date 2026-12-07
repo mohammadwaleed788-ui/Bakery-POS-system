@@ -1,0 +1,19 @@
+{
+  "name": "aroma-bakes-server",
+  "version": "1.0.0",
+  "description": "Backend REST API for Aroma Bakes website and POS",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "@clerk/express": "^2.1.105",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.10.0"
+  }
+}
