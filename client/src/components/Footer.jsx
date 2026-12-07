@@ -32,9 +32,9 @@ export default function Footer() {
             </div>
             <div className="small opacity-75 mt-2">
               Aroma Bakes &middot;{' '}
-              <Link to="/admin" className="opacity-75">
+              {/* <Link to="/admin" className="opacity-75">
                 Admin Panel
-              </Link>
+              </Link> */}
             </div>
           </div>
 
